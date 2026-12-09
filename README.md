@@ -51,6 +51,8 @@ Inspired by the `awesome` list philosophy.
   Convert between common units quickly and accurately.
 
 - **[URL Information Tool](https://loopplunk.com/urlinfo/)**  
+- **[Photo Tool Shed HEIC to JPG](https://phototoolshed.com/heic-to-jpg/)**
+  Convert iPhone HEIC photos to JPG without uploading the files.
   Analyze URLs and extract useful technical details.
 
 ---
